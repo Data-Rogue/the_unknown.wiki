@@ -1,4 +1,4 @@
-## Welcome to the the_unknown wiki!
+## Welcome to the The_Unknown wiki!
 A compilation of documentation for The_Unknown.
 
 ## What's the *The_Unknown*?
